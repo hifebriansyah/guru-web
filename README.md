@@ -9,6 +9,8 @@ Native apps of the same: `../guru-android` ([repo](https://github.com/hifebrians
   service worker). Needs Node 24 (`.nvmrc`).
 - **Worker:** `worker/guru.js`, deployed with `python3 tools/deploy_worker.py` (see `worker/guru.jsonc`). The teachers are the
   prompts in `agents/*.md`; Abi reads the Kitab in `abism/*.md`.
+- **Database:** Cloudflare D1. `erd.html` is a diagram of its two tables (one file, open it in a browser). Update it when the schema or
+  the list of teachers changes.
 
 ```bash
 npm install
