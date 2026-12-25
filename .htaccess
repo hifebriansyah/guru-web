@@ -1,5 +1,5 @@
 # Local Apache only (GitHub Pages ignores this file, and it is not copied into build/client/).
-# Serves the built site from build/client/ at http://localhost/for-fun/guru/ (build it with `npm run build:local`).
+# Serves the built site from build/client/ at http://localhost/for-fun/guru-web/ (build it with `npm run build:local`).
 # Needs mod_rewrite and `AllowOverride FileInfo` (or All) for this folder, like ../abimisme/.htaccess.
 # Always check with the server for a fresh copy while developing (a 304 answer is cheap).
 <IfModule mod_headers.c>
@@ -8,11 +8,11 @@
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteBase /for-fun/guru/
+  RewriteBase /for-fun/guru-web/
   # / -> the built page
   RewriteRule ^$ build/client/index.html [L]
   # a file of the build: assets/, storybook/, abism/, sw.js, the icons, ...
-  RewriteCond %{DOCUMENT_ROOT}/for-fun/guru/build/client/$1 -f
+  RewriteCond %{DOCUMENT_ROOT}/for-fun/guru-web/build/client/$1 -f
   RewriteRule ^(.+)$ build/client/$1 [L]
   # the address of a question (/apa-surga-itu-ada) has no file: the page opens and shows that question itself,
   # like 404.html does on GitHub Pages

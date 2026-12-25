@@ -1,4 +1,4 @@
-// BASE_PATH: the folder the site is served from ("/" at the domain root, "/for-fun/guru/" in a sub-folder).
+// BASE_PATH: the folder the site is served from ("/" at the domain root, "/for-fun/guru-web/" in a sub-folder).
 // It sets Vite's `base` and React Router's `basename`.
 export function basePath(): string {
   const raw = process.env.BASE_PATH || "/";

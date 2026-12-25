@@ -16,11 +16,11 @@ npm run dev              # http://localhost:5173
 npm run lint && npm run typecheck
 npm run storybook        # the components, http://localhost:6006
 npm run build-storybook && npm run build   # build/client: the site, 404.html, abism/, sw.js, storybook/
-npm run build:local      # Storybook, then the site with BASE_PATH=/for-fun/guru/ (see below)
+npm run build:local      # Storybook, then the site with BASE_PATH=/for-fun/guru-web/ (see below)
 ```
 
-- Local Apache: `npm run build:local` builds Storybook and the site with `BASE_PATH=/for-fun/guru/`; `.htaccess` then serves
-  `build/client/` at http://localhost/for-fun/guru/ (Storybook at `/storybook/`), like `../abimisme`. Rebuild after every change.
+- Local Apache: `npm run build:local` builds Storybook and the site with `BASE_PATH=/for-fun/guru-web/`; `.htaccess` then serves
+  `build/client/` at http://localhost/for-fun/guru-web/ (Storybook at `/storybook/`), like `../abimisme`. Rebuild after every change.
   Plain `npm run build` is for GitHub Pages (base `/`).
 
 Pushing to `main` builds and publishes `build/client` to GitHub Pages (`.github/workflows/pages.yml`).
