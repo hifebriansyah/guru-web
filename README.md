@@ -3,6 +3,8 @@
 Ask Gurus Their Perspectives. A React page (the same stack as Omon Omon) and a Cloudflare Worker
 that asks Gemini.
 
+Native apps of the same: `../guru-android` ([repo](https://github.com/hifebriansyah/guru-android)) and `../guru-ios` ([repo](https://github.com/hifebriansyah/guru-ios)). A change here usually belongs there too, see `AGENTS.md`.
+
 - **Page:** React 19, React Router 7 (single-page app), Vite, TypeScript, Tailwind CSS 4, Storybook, and a PWA (manifest, icons,
   service worker). Needs Node 24 (`.nvmrc`).
 - **Worker:** `worker/guru.js`, deployed with `python3 tools/deploy_worker.py` (see `worker/guru.jsonc`). The teachers are the
